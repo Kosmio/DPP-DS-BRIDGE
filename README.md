@@ -12,24 +12,6 @@ EU rules such as the Ecodesign for Sustainable Products Regulation (ESPR) and th
 
 Generic data space connectors exist, but they know nothing about passports: an application developer still has to model passports as data products, write access policies and handle credentials. DPP Bridge is the missing layer between the two.
 
-## How it works
-
-```
- DPP application (e.g. SIMPASS)
-            │  one stable API: publish · discover · negotiate · transfer · verify
-            ▼
- ┌──────────────────────── DPP Bridge ────────────────────────┐
- │  Identity │ Catalogue │ Contracts │ Transfer │ Verification │
- │     each brick runs on one of two interchangeable backends  │
- │  ┌──────────────────────┐      ┌─────────────────────────┐ │
- │  │ Placeholder backend  │ ───► │ Data space adapter      │ │
- │  │ (works on day one)   │      │ (Dataspace Protocol)    │ │
- │  └──────────────────────┘      └─────────────────────────┘ │
- └─────────────────────────────────────────────────────────────┘
-            ▼
- Federated data spaces: EDC connectors, federated catalogue,
- Keycloak / OpenID4VCI, wallets, sector domains (e.g. DataWood-X)
-```
 
 **The placeholder pattern.** Companies need a passport before their sector has a data space. DPP Bridge gives them a working backend immediately and a safe migration path afterwards: each brick has a precise contract, including error states and asynchronous negotiation, and the same conformance tests run against both backends.
 
