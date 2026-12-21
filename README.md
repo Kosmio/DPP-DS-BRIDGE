@@ -70,4 +70,6 @@ Questions, use cases and feedback are welcome in the [issues](https://github.com
 
 ## Licence
 
-Code in this repository is released under the [Apache License 2.0](LICENSE).
+Code in this repository is released under the [European Union Public Licence v1.2](LICENSE) (EUPL-1.2). Documentation and the DPP data product profile (SHACL shapes, policy templates) are released under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC-BY-4.0).
+
+Adapters contributed upstream to projects that use another licence, such as Eclipse Dataspace Components (Apache-2.0), follow the licence of the receiving project.
